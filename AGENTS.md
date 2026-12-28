@@ -15,7 +15,7 @@ Rust crate `commonplace-cli`, binary `commonplace`: a command-line tool for the 
 - Lint: `cargo clippy --all-targets -- -D warnings`
 - Format: `cargo fmt` (CI runs `cargo fmt --check`)
 
-CI runs format, lint, and test on Linux, macOS, and Windows for every push and pull request.
+CI runs format, lint, and test on Linux, macOS, and Windows for every pull request and every push to `master`.
 
 ## Layout
 
